@@ -1,0 +1,6 @@
+{
+  "name": "AeroGrid 3D — Excel to 3D Chart Studio",
+  "description": "Interactive Excel-to-3D chart studio for wind farm generation, PLF benchmarking, and multi-series spreadsheet visualization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
